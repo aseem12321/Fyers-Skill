@@ -1,0 +1,10 @@
+Prompt: Use the fyers-trading skill and the Python in .venv. Don't place any orders.
+Backtest an opening range breakout on NSE:NIFTY50-INDEX 5 minute candles, 25 Sep 2026 to 23 Dec 2026. Times are candle start times in IST.
+Range: high and low of the candles from 9:15 up to 9:30.
+Entry: from 9:30, a candle that closes above the range high means buy, below the range low means sell short. Fill at the next candle's open. No signal after the 14:30 candle. One trade per day.
+Stop loss: the other side of the range, checked from the entry candle. If a candle opens beyond the stop, exit at that open, else at the stop.
+Exit: if the stop is not hit, exit at the open of the 15:15 candle.
+Cost: 2 points per trade.
+Show trades, wins, total points, average per trade and the last 10 trades.
+Save in video09_opening_range/skill_backtest.py.
+Don't read the other Python files in that folder.

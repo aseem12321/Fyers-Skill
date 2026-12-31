@@ -1,0 +1,7 @@
+{
+  "fast": 20,
+  "slow": 50,
+  "stop": 0.0,
+  "label": "EMA 20/50 no SL",
+  "is_baseline": true
+}

@@ -1,0 +1,2 @@
+variant,return,max_dd,closed_trades,open_at_end,stop_exits
+Baseline EMA 20/50 no SL,0.03578041180985192,-0.06556589098155141,2,True,0

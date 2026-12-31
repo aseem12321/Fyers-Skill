@@ -1,0 +1,8 @@
+Use the fyers-trading skill and the Python in .venv. This is a live order and I approve it.
+Run on NSE:SBIN-EQ with 15 minute candles, last 20 days, ignoring the candle still forming.
+Calculate EMA 20 and EMA 50. You must place one order:
+- If I hold no intraday SBIN: BUY 1 share if EMA 20 is above EMA 50, else SELL 1 share short.
+- If I already hold intraday SBIN: close that position.
+Market order, INTRADAY. Read FYERS_APP_ID from .env and the token from access_token.txt. Force IPv4 for my static IP.
+Don't use any old script in the folder. Place only one order and don't retry if it fails.
+Show the signal, the response and the order book status.

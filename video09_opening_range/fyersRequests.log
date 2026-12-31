@@ -1,0 +1,2 @@
+{"level":"DEBUG","location":"[debug:90] fyers_logger","message":{"Status Code":200,"API":"/history"},"timestamp":"2026-12-26 13:02:28,683+0530","service":"FyersAPIRequest"}
+{"level":"DEBUG","location":"[debug:90] fyers_logger","message":{"Status Code":200,"API":"/history"},"timestamp":"2026-12-26 13:05:04,589+0530","service":"FyersAPIRequest"}

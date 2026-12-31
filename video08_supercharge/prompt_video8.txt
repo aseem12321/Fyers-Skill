@@ -1,0 +1,9 @@
+Prompt1: Use the fyers-supercharge skill with the fyers-trading skill and the Python in .venv. Don't place any orders.
+Baseline: NSE:NIFTY50-INDEX daily candles, long only. Capital Rs 1,00,000. Per side: 0.12% charges, 0.05% slippage, Rs 20 per order. Skip the first 50 candles.
+Entry: buy at next day's open when EMA 20 is above EMA 50 (pandas ewm span).
+Exit: sell at next day's open when EMA 20 is no longer above EMA 50.
+The baseline has no stop loss. For variants with a stop loss: if the daily close falls below entry price by that percent, sell at next day's open.
+Periods: 2022-2024 and 2025, each run separately.
+Improve EMA lengths and stop loss using 2022-2024 only. Don't use 2025 to choose variants. Test the final pick on 2025 once.
+Run one round only, then stop. Show baseline and best variants with return, max drawdown and trades.
+Save files in video08_supercharge/.

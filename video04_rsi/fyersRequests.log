@@ -1,0 +1,5 @@
+{"level":"DEBUG","location":"[debug:90] fyers_logger","message":{"Status Code":200,"API":"/history"},"timestamp":"2026-12-26 10:45:41,803+0530","service":"FyersAPIRequest"}
+{"level":"DEBUG","location":"[debug:90] fyers_logger","message":{"Status Code":200,"API":"/history"},"timestamp":"2026-12-26 10:45:41,846+0530","service":"FyersAPIRequest"}
+{"level":"DEBUG","location":"[debug:90] fyers_logger","message":{"Status Code":200,"API":"/history"},"timestamp":"2026-12-26 10:45:41,886+0530","service":"FyersAPIRequest"}
+{"level":"DEBUG","location":"[debug:90] fyers_logger","message":{"Status Code":200,"API":"/history"},"timestamp":"2026-12-26 10:45:41,934+0530","service":"FyersAPIRequest"}
+{"level":"DEBUG","location":"[debug:90] fyers_logger","message":{"Status Code":200,"API":"/history"},"timestamp":"2026-12-26 10:45:41,972+0530","service":"FyersAPIRequest"}

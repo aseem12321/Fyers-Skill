@@ -1,0 +1,7 @@
+# Video 7 - Paste this line into: crontab -e   (on the server)
+# Runs 1 minute after every 15-minute candle closes, 9:16 to 15:31, Monday to Friday (server set to IST).
+# The 15:01 run exits any open position (square-off time in run_strategy.py).
+# Output is added to strategy.log in the course folder.
+1,16,31,46 9-15 * * 1-5 cd ~/fyers-skills-course && .venv/bin/python video07_aws_cron/run_strategy.py >> strategy.log 2>&1
+
+# Check it ran:   tail -n 20 ~/fyers-skills-course/strategy.log
